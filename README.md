@@ -1,2 +1,3 @@
-# cloud-backup
-Terraform code to setup cloud storage for content backup.
+# Cloud Backup
+
+Infrastructure code to setup cloud storage for NAS backup.

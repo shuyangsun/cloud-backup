@@ -1,0 +1,4 @@
+{
+  "*.md": "bunx prettier --write",
+  "*.tf": ["terraform fmt", "tflint --fix --filter"]
+}
